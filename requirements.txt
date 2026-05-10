@@ -1,0 +1,7 @@
+streamlit
+vibe-trading-ai
+autohedge
+python-dotenv
+nautilus-trader
+py-clob-client
+prediction-market-backtesting
